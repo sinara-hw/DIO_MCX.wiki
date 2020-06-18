@@ -1,4 +1,11 @@
-DIO_MCX16 is simple, fast, not isolated DIO.
+# DIO MCX
+
+High speed, 16 channel, non-isolated IO EEM board
+
+Design files (schematics, PCB layouts, BOMs) can be found at [DIO_MCX/releases](https://github.com/sinara-hw/DIO_MCX/releases).
+
+## Overview
+
 Features:
 - 16 IOs, MCX, 50Ohm capable (3V3 drive levels)
 - direction controlled by DIP switch in 4 groups
